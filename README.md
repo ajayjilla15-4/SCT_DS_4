@@ -3,25 +3,25 @@ Traffic Accident Data Analysis using Python, Pandas, and Matplotlib to identify 
 
 # 🚦 Traffic Accident Data Analysis
 
-This project was completed as part of my **SkillCraft Technology Data Science Internship – Task 04**. The objective is to analyze traffic accident data to identify patterns related to road conditions, weather conditions, and time of day, while visualizing accident hotspots and contributing factors.
+This project was completed as part of my **SkillCraft Technology Data Science Internship – Task 04**. The objective is to analyze traffic accident data to identify patterns related to weather conditions, time of day, and accident severity while visualizing accident hotspots and contributing factors.
 
 ---
 
 ## 📌 Project Overview
 
-In this project, I analyzed a real-world traffic accident dataset using Python. The data was explored to discover meaningful insights, including accident frequency by time of day, weather conditions, accident severity, and geographical hotspots. Various visualizations were created to better understand accident trends.
+This project analyzes real-world traffic accident data using Python. The dataset is explored to identify meaningful trends and patterns, including accident frequency by hour, weather conditions, cities with the most accidents, accident severity, and geographical hotspots through data visualization.
 
 ---
 
 ## 🚀 Features
 
 - Load and analyze traffic accident data
-- Extract accident patterns by hour of the day
-- Analyze accidents under different weather conditions
-- Identify cities with the highest number of accidents
+- Analyze accidents by hour of the day
+- Identify the top weather conditions associated with accidents
+- Find the cities with the highest number of accidents
 - Visualize accident severity distribution
 - Display accident hotspot locations using latitude and longitude
-- Generate insightful visualizations with Matplotlib
+- Generate informative charts using Matplotlib
 
 ---
 
@@ -36,11 +36,25 @@ In this project, I analyzed a real-world traffic accident dataset using Python. 
 ## 📁 Project Structure
 
 ```
-Task4_Traffic_Accident_Analysis/
+SCT_DS_4/
 │── accident_analysis.py
-│── US_Accidents_March23.csv
 │── README.md
+│── .gitignore
 ```
+
+---
+
+## 📂 Dataset
+
+The dataset used for this project is the **US Accidents (2016–2023)** dataset.
+
+Due to its large size (approximately 2.85 GB), it is **not included** in this repository.
+
+You can download the dataset from Kaggle:
+
+https://www.kaggle.com/datasets/sobhanmoosavi/us-accidents
+
+After downloading, place the CSV file (`US_Accidents_March23.csv`) in the project folder before running the program.
 
 ---
 
@@ -49,7 +63,7 @@ Task4_Traffic_Accident_Analysis/
 ### 1. Clone this repository
 
 ```bash
-git clone https://github.com/your-username/your-repository-name.git
+git clone https://github.com/your-username/SCT_DS_4.git
 ```
 
 ### 2. Install the required libraries
@@ -58,7 +72,11 @@ git clone https://github.com/your-username/your-repository-name.git
 pip install pandas matplotlib
 ```
 
-### 3. Run the project
+### 3. Download the dataset
+
+Download **US_Accidents_March23.csv** from Kaggle and place it inside the project folder.
+
+### 4. Run the program
 
 ```bash
 python accident_analysis.py
@@ -76,7 +94,7 @@ The program generates the following visualizations:
 - 🥧 Accident Severity Distribution
 - 🗺️ Accident Hotspots (Latitude vs Longitude)
 
-These visualizations help identify accident trends and contributing factors from the dataset.
+These visualizations help identify accident patterns and contributing factors from the traffic accident dataset.
 
 ---
 
@@ -84,14 +102,10 @@ These visualizations help identify accident trends and contributing factors from
 
 **Internship:** SkillCraft Technology – Data Science Internship
 
-**Task:** Task 04 – Traffic Accident Data Analysis
-
----
+**Task:** Task 04 – Traffic Accident Data
 
 ## 👨‍💻 Author
 
 **JILLA AJAY**
 
----
-
-⭐ If you found this project interesting, feel free to star this repository!
+Data Science Intern | Python Enthusiast
